@@ -1,16 +1,16 @@
 # 加拿大区 Apple ID 怎么获取｜英文界面与外区应用下载指南
 
-[加拿大区 Apple ID 获取与使用指南：加区商店为英文界面，应用覆盖与美区高度接近，是美区之外最实用的英文区。本仓库说明加区与美区的实际差别、加区账号的适用场景，以及加区独享号的规格与价格区间。](https://nbid666.com/categories/CA)
+[加拿大区 Apple ID 获取与使用指南：加区商店为英文界面，应用覆盖与美区高度接近，是美区之外最实用的英文区。本仓库说明加区与美区的实际差别、加区账号的适用场景，以及加区独享号的规格与价格区间。](https://gg.tangping.icu/categories/CA)
 
 
 <p align="center"><b>👇 三个都是按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://nbid666.com/categories/CA" title="查看本区独享老号，带密保、可转区、自动发货"><img src="assets/btn_buy.png" alt="立即购买 · 本区独享老号" height="68"></a>
+  <a href="https://gg.tangping.icu/categories/CA" title="查看本区独享老号，带密保、可转区、自动发货"><img src="assets/btn_buy.png" alt="立即购买 · 本区独享老号" height="68"></a>
   <br><br>
   <a href="https://id.tangping.icu/" title="免费共享取号，密码定期轮换，失效自动重置"><img src="assets/btn_free.png" alt="免费共享 · 立即取号" height="68"></a>
   <br><br>
-  <a href="https://nbid666.com/products" title="美港台日韩土加菲全区现货，可对比价格"><img src="assets/btn_all.png" alt="全部地区 · 对比价格" height="68"></a>
+  <a href="https://gg.tangping.icu/products" title="美港台日韩土加菲全区现货，可对比价格"><img src="assets/btn_all.png" alt="全部地区 · 对比价格" height="68"></a>
 </p>
 
 > 最近更新：2026-12-21
@@ -80,8 +80,8 @@ App Store → 右上角头像 → 拉到底 → 退出登录 → 输入账号。
 
 | 渠道 | 地址 | 说明 |
 |---|---|---|
-| **加拿大区独享老号** | [加拿大区现货](https://nbid666.com/categories/CA) | 带密保、可转区、自动发货 |
-| **各区老号总览** | [全部商品](https://nbid666.com/products) | 美/港/台/日/韩/土/加/菲同店可选 |
+| **加拿大区独享老号** | [加拿大区现货](https://gg.tangping.icu/categories/CA) | 带密保、可转区、自动发货 |
+| **各区老号总览** | [全部商品](https://gg.tangping.icu/products) | 美/港/台/日/韩/土/加/菲同店可选 |
 | **免费共享取号** | [实时取号页](https://id.tangping.icu/) | 密码按需获取，失效自动重置 |
 
 本仓库不提供具体账号密码——密码定期轮换，写了也会失效。
@@ -106,7 +106,7 @@ App Store → 右上角头像 → 拉到底 → 退出登录 → 输入账号。
 
 ## 相关资源
 
-- [各区 Apple ID 怎么选（八大区域用途对比）](https://nbid666.com/blog/apple-id-region-guide)
+- [各区 Apple ID 怎么选（八大区域用途对比）](https://gg.tangping.icu/blog/apple-id-region-guide)
 
 ---
 
